@@ -1,0 +1,5 @@
+flask
+RPi.GPIO
+adafruit-circuitpython-apds9960
+smbus2
+requests
