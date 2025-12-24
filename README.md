@@ -40,3 +40,12 @@ Gesture control directly toggles relays using APDS9960.
 pip install -r requirements.txt
 python3 app.py
 python3 gesture_control.py
+
+
+
+## Authors
+- Rahul Chhaba  
+- Himanshu Pravin Bhadane  
+- Priyanshu Kumar  
+- Yug Sharma  
+- Mayank Singh 
